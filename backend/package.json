@@ -1,0 +1,32 @@
+{
+  "name": "devswarm-backend",
+  "version": "1.0.0",
+  "description": "Backend for DevSwarm multi-agent AI developer team",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.1.42",
+    "@langchain/langgraph": "^0.1.9",
+    "@langchain/openai": "^0.0.25",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-async-errors": "^3.1.1",
+    "joi": "^17.11.0",
+    "jsonwebtoken": "^9.0.2",
+    "langchain": "^0.1.32",
+    "langsmith": "^0.0.62",
+    "mongoose": "^7.5.0",
+    "openai": "^4.32.0",
+    "socket.io": "^4.7.2",
+    "socket.io-client": "^4.7.2",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
